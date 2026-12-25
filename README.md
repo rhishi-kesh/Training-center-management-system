@@ -1,5 +1,5 @@
 <p align="center">
-    <h1 align="center">RICT Management System</h1>
+    <h1 align="center">Training-center-management-system</h1>
 </p>
 
 ## Introduction
@@ -7,13 +7,13 @@
 <p> Management System To Manage Course, Student, Payment, Mentor, Homework, Attendance, Visitor, Certificate, Role & Permission & Student, Mantor, Admin Authentication, Authorization, And Profile Management. </p>
 
 Admin Dashboard
-<img src="https://github.com/rhishi-kesh/RICT-Management-System/blob/main/admin.png" alt="Rhishi-kesh">
+<img src="https://github.com/rhishi-kesh/Training-center-management-system/blob/main/admin.png" alt="Rhishi-kesh">
 
 Mentor Dashboard
-<img src="https://github.com/rhishi-kesh/RICT-Management-System/blob/main/mentor.png" alt="Rhishi-kesh">
+<img src="https://github.com/rhishi-kesh/Training-center-management-system/blob/main/mentor.png" alt="Rhishi-kesh">
 
 Student Dashboard
-<img src="https://github.com/rhishi-kesh/RICT-Management-System/blob/main/student.png" alt="Rhishi-kesh">
+<img src="https://github.com/rhishi-kesh/Training-center-management-system/blob/main/student.png" alt="Rhishi-kesh">
 
 ## Contributor
 
@@ -69,7 +69,7 @@ php artisan optimize
 ```sh
 npm run dev
 ```
-Open another tab and run below command
+Open another tab and run the command
 
 ```sh
 php artisan serve
